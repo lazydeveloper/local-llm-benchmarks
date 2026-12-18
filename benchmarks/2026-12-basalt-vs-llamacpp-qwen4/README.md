@@ -19,6 +19,8 @@ Hardware: see [HARDWARE.md](../../HARDWARE.md).
 |---|---|
 | llama.cpp | b13171, Windows CUDA 13.5 x64 release |
 | Basalt | v0.8.0, Windows x64 release |
+| NVIDIA driver | 610.88 |
+| OS | Windows 11 Pro, build 26300 |
 
 ### Models
 

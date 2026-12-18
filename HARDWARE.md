@@ -9,10 +9,9 @@ All benchmarks in this repo run on this machine unless a benchmark's README says
 | Motherboard | MSI MAG X870 TOMAHAWK WIFI |
 | BIOS | 1.A60 (AMD AGESA ComboAm5PI 1.2.0.3e) |
 | RAM | 64 GB DDR5, running at 3600 MT/s, CL30-30-30-58 |
-| OS | Windows |
-| NVIDIA driver | 610.88 |
+| OS | Windows 11 Pro |
 
-Engine versions (llama.cpp, Basalt, etc.) change between benchmarks, so each benchmark's README lists the versions it used.
+Software versions (engines, NVIDIA driver, OS build) change between benchmarks, so each benchmark's README lists the versions it used.
 
 ## CPU-Z screenshots
 
