@@ -8,4 +8,4 @@ Each benchmark lives in its own folder under [`benchmarks/`](benchmarks/) with i
 
 | Date | Benchmark | Headline result |
 |---|---|---|
-| | _No benchmarks yet_ | |
+| 2026-12 | [Basalt vs llama.cpp (Qwen4-35B-A3B)](benchmarks/2026-12-basalt-vs-llamacpp-qwen4/) | Basalt ~3.2× faster decode (~695 vs ~219 tok/s) |
